@@ -4,12 +4,11 @@ import WindowWrapper from '#hoc/WindowWrapper';
 import useWindowStore from '#store/window';
 import { socials } from '#constants';
 import { motion } from 'framer-motion';
-import { Mail, MapPin, ExternalLink } from 'lucide-react';
+import { ExternalLink, FolderGit2, Globe } from 'lucide-react';
 import { InstagramIcon } from '@/components/ui/instagram';
 import { LinkedinIcon } from '@/components/ui/linkedin';
 import { GithubIcon } from '@/components/ui/github';
 import { DribbbleIcon } from '@/components/ui/dribbble';
-import { MailCheckIcon } from '@/components/ui/mail-check';
 import { MapPinIcon } from '@/components/ui/map-pin';
 
 /* ─── Variants ────────────────────────────────────────────────────────────── */
@@ -93,6 +92,10 @@ const SocialRow = ({ social }) => {
                     <LinkedinIcon size={15} style={{ color: 'rgba(0,0,0,0.72)' }} />
                 ) : social.text === 'Github' ? (
                     <GithubIcon size={15} style={{ color: 'rgba(0,0,0,0.72)' }} />
+                ) : social.text === 'Repositories' ? (
+                    <FolderGit2 size={15} style={{ color: 'rgba(0,0,0,0.72)' }} />
+                ) : social.text === 'MEXT Planner' ? (
+                    <Globe size={15} style={{ color: 'rgba(0,0,0,0.72)' }} />
                 ) : social.text === 'Dribbble' ? (
                     <DribbbleIcon size={15} style={{ color: 'rgba(0,0,0,0.72)' }} />
                 ) : (
@@ -141,8 +144,8 @@ const Contact = () => {
 
                     <div className="ct-avatar-wrap">
                         <motion.img
-                            src="/images/avatar.png"
-                            alt="Sruthika"
+                            src="/images/github/bhuvan-avatar.png"
+                            alt="Bhuvan0x"
                             className="ct-avatar"
                             initial={{ scale: 0.82, opacity: 0 }}
                             animate={{ scale: 1,    opacity: 1 }}
@@ -157,8 +160,8 @@ const Contact = () => {
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.4, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
                     >
-                        <h3 className="ct-name font-bricolage">Sruthika</h3>
-                        <p className="ct-role font-mona font-medium">UI / UX Designer</p>
+                        <h3 className="ct-name font-bricolage">Bhuvan0x</h3>
+                        <p className="ct-role font-mona font-medium">Student Developer</p>
                     </motion.div>
 
                     {/* Status badge */}
@@ -190,15 +193,15 @@ const Contact = () => {
                         animate="visible"
                     >
                         <InfoRow
-                            icon={MailCheckIcon}
-                            label="Email"
-                            value="sruthika384@gmail.com"
-                            href="mailto:sruthika384@gmail.com"
+                            icon={GithubIcon}
+                            label="GitHub"
+                            value="github.com/bhuvan0x"
+                            href="https://github.com/bhuvan0x"
                         />
                         <InfoRow
                             icon={MapPinIcon}
-                            label="Location"
-                            value="India"
+                            label="North Star"
+                            value="Science & Engineering, Japan"
                         />
                     </motion.div>
 

@@ -61,7 +61,7 @@ const ImageWithLoader = ({ src, className, alt, showText = false, spinnerSize = 
 
 const Photos = () => {
     const { closeWindow, openWindow } = useWindowStore();
-    const [activeTab, setActiveTab] = useState('All Certificates');
+    const [activeTab, setActiveTab] = useState('All Builds');
     const [isMaximized, setIsMaximized] = useState(false);
     const [searchQuery, setSearchQuery] = useState('');
     const [viewMode, setViewMode] = useState('grid');
@@ -74,7 +74,7 @@ const Photos = () => {
     const contentRef = useRef(null);
 
     // Navigation history
-    const [history, setHistory] = useState(['All Certificates']);
+    const [history, setHistory] = useState(['All Builds']);
     const [historyIdx, setHistoryIdx] = useState(0);
     const canGoBack = historyIdx > 0;
     const canGoForward = historyIdx < history.length - 1;
@@ -122,11 +122,20 @@ const Photos = () => {
         showToast(TAG_COLORS[next] ? '🏷️ Tag applied' : '🏷️ Tag removed');
     };
 
-    // Initial images data (Certificates)
+    // Initial images data (Bhuvan0x Builds & Visual Showcase from GitHub README)
     const INITIAL_IMAGES = [
-        { id: 'g1', url: '/images/gal-1.jpg', name: 'Reinforcement Learning in Business Applications', issuer: 'Retech Solutions Pvt. Ltd.', type: 'Proficiency', categories: ['All Certificates', 'Courses', 'Proficiency'], size: '664 KB', date: 'May 15, 2024' },
-        { id: 'g2', url: '/images/gal-2.jpg', name: 'UI/UX Internship – SOTT Academy', issuer: 'SOTT Academy', type: 'Internship', categories: ['All Certificates', 'Internship'], size: '479 KB', date: 'Dec 20, 2024' },
-        { id: 'g3', url: '/images/gal-3.jpg', name: 'Java Full Stack – Digital Skills Readiness', issuer: 'Wipro TalentNext', type: 'Course Completion', categories: ['All Certificates', 'Courses'], size: '243 KB', date: 'Oct 31, 2025' },
+        { id: 'b1', url: '/images/github/profile-hero.svg', name: 'Bhuvan0x — Ideas into Systems', issuer: 'GitHub Profile Banner', type: 'Hero', categories: ['All Builds', 'Pinned'], size: '15 KB', date: 'Hero Banner' },
+        { id: 'b2', url: '/images/github/card-study-arc.svg', name: 'Study Arc 2027', issuer: 'Local-First PWA · React & IndexedDB', type: 'Pinned', categories: ['All Builds', 'Pinned'], size: '5.7 KB', date: 'Offline Hub' },
+        { id: 'b3', url: '/images/github/card-mext-guide.svg', name: 'MEXT Info Guide', issuer: 'UTokyo CS · Scholarship Tracker', type: 'Live Web', categories: ['All Builds', 'Live Web'], size: '4.8 KB', date: 'Live App' },
+        { id: 'b4', url: '/images/github/card-willed-chess.svg', name: 'Willed Chess', issuer: 'Three.js · WebGL · Game AI', type: 'Pinned', categories: ['All Builds', 'Pinned', 'Live Web', 'AI & Systems'], size: '4.8 KB', date: 'Live App' },
+        { id: 'b5', url: '/images/github/alya-primebook.svg', name: 'Alya Primebook — Stardust v1.9', issuer: 'Qwen3 · Whisper.cpp · Rust Core v1.1', type: 'Private R&D', categories: ['All Builds', 'AI & Systems', 'Pinned'], size: '13 KB', date: 'ARM64 Local AI' },
+        { id: 'b6', url: '/images/github/card-ai-nexus.svg', name: 'AI-Nexus Radar', issuer: 'Web Extraction · Schema Drift Repair', type: 'Live Web', categories: ['All Builds', 'AI & Systems', 'Live Web'], size: '5.0 KB', date: 'Live App' },
+        { id: 'b7', url: '/images/github/card-mouse-pulse.svg', name: 'Mouse Pulse', issuer: 'Polling Rate & CPI/DPI Lab', type: 'Pinned', categories: ['All Builds', 'Pinned', 'Live Web'], size: '5.2 KB', date: 'Live App' },
+        { id: 'b8', url: '/images/github/card-slideforge.svg', name: 'SlideForge AI', issuer: 'Presentation Blueprint Planner', type: 'Live Web', categories: ['All Builds', 'AI & Systems', 'Live Web'], size: '4.9 KB', date: 'Live App' },
+        { id: 'b9', url: '/images/github/card-sharingan.svg', name: 'Sharingan Terminal', issuer: 'Python · Procedural ANSI Art', type: 'Pinned', categories: ['All Builds', 'Pinned'], size: '5.2 KB', date: 'CLI Art' },
+        { id: 'b10', url: '/images/github/card-linux-suite.svg', name: 'Termux Debian & XFCE Lab', issuer: 'Shell · Python · QML · X11', type: 'Systems', categories: ['All Builds', 'AI & Systems'], size: '4.9 KB', date: 'Linux Lab' },
+        { id: 'b11', url: '/images/github/toolbox-liquid.svg', name: 'Toolbox & Exploration Matrix', issuer: 'Languages · Web · Local AI · XR', type: 'Overview', categories: ['All Builds', 'AI & Systems'], size: '7.7 KB', date: 'Tech Matrix' },
+        { id: 'b12', url: '/images/github/build-constellation.svg', name: 'Liquid-Crystal Build Constellation', issuer: 'Orbital Project Map', type: 'Map', categories: ['All Builds', 'Pinned'], size: '15 KB', date: 'Constellation' },
     ];
 
     // Category-mapped gallery images with persistence
@@ -168,7 +177,7 @@ const Photos = () => {
     };
 
     const filteredImages = imagesData.filter(img => 
-        (activeTab === 'All Certificates' || img.categories.includes(activeTab)) &&
+        (activeTab === 'All Builds' || img.categories.includes(activeTab)) &&
         img.name.toLowerCase().includes(searchQuery.toLowerCase())
     );
 
@@ -216,10 +225,10 @@ const Photos = () => {
     }, [activeTab]);
 
     const tabs = [
-        { id: 'All Certificates', icon: '/icons/gicon1.svg', label: 'All Certificates' },
-        { id: 'Internship', icon: '/icons/work.svg', label: 'Internship' },
-        { id: 'Courses', icon: '/icons/gicon2.svg', label: 'Courses' },
-        { id: 'Proficiency', icon: '/icons/info.svg', label: 'Proficiency' },
+        { id: 'All Builds', icon: '/icons/gicon1.svg', label: 'All Builds' },
+        { id: 'Pinned', icon: '/icons/work.svg', label: 'Pinned' },
+        { id: 'AI & Systems', icon: '/icons/gicon2.svg', label: 'AI & Systems' },
+        { id: 'Live Web', icon: '/icons/info.svg', label: 'Live Web' },
         { id: 'Favorites', icon: '/icons/gicon5.svg', label: 'Favorites' },
     ];
 
@@ -376,7 +385,7 @@ const Photos = () => {
                     <Sidebar collapsible="none" className="w-[180px] md:w-[200px] bg-[#f6f6f6]/80 border-r border-gray-200/60 h-full">
                         <SidebarContent className="custom-scrollbar">
                             <SidebarGroup>
-                                <SidebarGroupLabel className="text-[11px] font-semibold text-gray-400/80 tracking-widest uppercase py-3 px-4 border-b-0 mt-3">Certificates</SidebarGroupLabel>
+                                <SidebarGroupLabel className="text-[11px] font-semibold text-gray-400/80 tracking-widest uppercase py-3 px-4 border-b-0 mt-3">Showcase</SidebarGroupLabel>
                                 <SidebarGroupContent className="px-2">
                                     <SidebarMenu className="gap-0.5">
                                         {tabs.map((tab) => (
@@ -471,13 +480,13 @@ const Photos = () => {
                                                 {/* Image — macOS Photos style: rounded, blue ring on hover */}
                                                 <div
                                                     className="relative w-full overflow-hidden rounded-lg transition-all duration-[420ms] ease-[cubic-bezier(0.25,0.46,0.45,0.94)]"
-                                                    style={{ aspectRatio: '4/3', background: '#e8e8e8' }}
+                                                    style={{ aspectRatio: '16/10', background: '#070b16' }}
                                                 >
                                                     <ImageWithLoader
                                                         src={img.url}
                                                         alt={img.name}
                                                         spinnerSize="h-5 w-5"
-                                                        className="w-full h-full object-cover object-top"
+                                                        className="w-full h-full object-contain bg-[#070b16]"
                                                     />
                                                     {/* macOS-style blue selection ring on hover */}
                                                     <div className="absolute inset-0 rounded-lg ring-[2.5px] ring-inset ring-transparent group-hover:ring-[rgba(0,122,255,0.45)] transition-all duration-[420ms] ease-[cubic-bezier(0.25,0.46,0.45,0.94)] pointer-events-none" />

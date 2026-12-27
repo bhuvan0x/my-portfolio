@@ -9,6 +9,11 @@ import { ViteImageOptimizer } from 'vite-plugin-image-optimizer'
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
+  server: {
+    host: '0.0.0.0',
+    port: 3000,
+    allowedHosts: true,
+  },
   plugins: [react(), tailwindcss(), ViteImageOptimizer({
     jpg: { quality: 80 },
     jpeg: { quality: 80 },

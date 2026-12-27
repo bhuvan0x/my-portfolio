@@ -83,15 +83,15 @@ const Welcome = () => {
                 <TextEffect as="p" preset='fade-in-blur' per="char" speedReveal={1.5} speedSegment={0.5} 
                     charClassName="letter text-xl sm:text-2xl md:text-3xl font-georama" 
                     charStyle={{ fontVariationSettings: "'wght' 200" }}>
-                    Designing intuitive experiences that users loves
+                    Ideas into living systems
                 </TextEffect>
             </div>
             <h1 ref={titleRef} className='mt-3 sm:mt-4 leading-none pointer-events-auto'>
-                {renderText("Sruthika",
+                {renderText("Bhuvan0x",
                     "text-6xl sm:text-7xl md:text-9xl italic font-georama"
                 )}
             </h1>
-            <p className="mt-2 pointer-events-auto">{renderText("UI / UX Designer",
+            <p className="mt-2 pointer-events-auto">{renderText("Student Developer · AI · Systems · Web",
                 "text-lg sm:text-xl md:text-2xl font-georama"
             )}
             </p>

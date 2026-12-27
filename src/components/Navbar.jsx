@@ -51,7 +51,7 @@ const Navbar = () => {
         <div className="flex items-center gap-2">
           <img src="/images/logo.svg" alt="logo" className="size-4 invert" />
           <p className="font-bold text-[13px] font-mona tracking-tight flex items-center shrink-0">
-            Sruthika<span className="hidden sm:inline">'s Portfolio</span>
+            Bhuvan<span className="hidden sm:inline">'s Portfolio</span>
           </p>
 
           <ul className="ml-4 hidden md:flex items-center">
@@ -83,8 +83,8 @@ const Navbar = () => {
               aria-label="User Menu"
             >
               <img
-                src="/images/avatar.png"
-                alt="Sruthika"
+                src="/images/github/bhuvan-avatar.png"
+                alt="Bhuvan0x"
                 className="w-[22px] h-[22px] rounded-full object-cover border border-white/20 shadow-sm"
               />
             </li>
@@ -136,7 +136,7 @@ const Navbar = () => {
                       <div className="px-2 py-[7px] bg-white/10 backdrop-blur-sm text-white rounded-md flex justify-between items-center cursor-pointer border-2 border-white/15 shadow-sm">
                          <div className="flex items-center gap-2">
                              <WifiIcon size={14} className="opacity-80" />
-                             <span className="text-[13px] font-semibold leading-tight">Sruthika's Network</span>
+                             <span className="text-[13px] font-semibold leading-tight">Bhuvan's Network</span>
                          </div>
                          <CheckIcon size={14} className="text-white/80" />
                       </div>
@@ -148,13 +148,13 @@ const Navbar = () => {
                       <div className="px-2 py-[7px] hover:bg-white/10 rounded-md flex justify-between items-center cursor-pointer transition-colors group">
                          <div className="flex items-center gap-2">
                              <WifiIcon size={14} className="opacity-40 group-hover:opacity-100" />
-                             <span className="text-[13px] font-medium text-gray-300 group-hover:text-white leading-tight transition-colors">Workspace_5G</span>
+                             <span className="text-[13px] font-medium text-gray-300 group-hover:text-white leading-tight transition-colors">Local_AI_Lab</span>
                          </div>
                       </div>
                       <div className="px-2 py-[7px] hover:bg-white/10 rounded-md flex justify-between items-center cursor-pointer transition-colors group">
                          <div className="flex items-center gap-2">
                              <WifiIcon size={14} className="opacity-40 group-hover:opacity-100" />
-                             <span className="text-[13px] font-medium text-gray-300 group-hover:text-white leading-tight transition-colors">Design Studio</span>
+                             <span className="text-[13px] font-medium text-gray-300 group-hover:text-white leading-tight transition-colors">Termux_X11_5G</span>
                          </div>
                       </div>
                   </div>
@@ -174,15 +174,15 @@ const Navbar = () => {
                   <div className="w-full flex items-start gap-4 px-1.5 py-3 ml-0">
                       <div className="relative shrink-0">
                       <img
-                        src="/images/avatar.png"
-                        alt="Sruthika"
+                        src="/images/github/bhuvan-avatar.png"
+                        alt="Bhuvan0x"
                         className="w-11 h-11 rounded-full object-cover border-[1.5px] border-white/20 shadow-inner"
                       />
                       <div className="absolute -bottom-0 -right-0 w-3.5 h-3.5 bg-green-500 border-[2px] border-[#1a1a1a] rounded-full shadow-sm" />
                   </div>
                       <div className="flex flex-col justify-start items-start min-w-0 flex-1 gap-1.5">
-                          <div className="text-[14px] font-bold leading-none tracking-tight truncate text-white text-left">Sruthika</div>
-                          <div className="text-[11px] text-gray-400 font-medium leading-tight tracking-wide text-left uppercase">UI/UX Designer</div>
+                          <div className="text-[14px] font-bold leading-none tracking-tight truncate text-white text-left">Bhuvan0x</div>
+                          <div className="text-[11px] text-gray-400 font-medium leading-tight tracking-wide text-left uppercase">Student Developer</div>
                       </div>
                   </div>
 
@@ -246,7 +246,7 @@ const Navbar = () => {
                            }}
                         >
                            <LogOut size={15} className="menu-icon text-gray-400 group-hover:text-white transition-opacity duration-200" strokeWidth={2.5} />
-                           <span className="text-[13px] font-medium leading-none">Log Out Sruthika...</span>
+                           <span className="text-[13px] font-medium leading-none">Log Out Bhuvan0x...</span>
                         </Button>
                       </motion.div>
                   </div>
@@ -281,7 +281,7 @@ const Navbar = () => {
                           <div className="flex flex-col items-start min-w-0 flex-1">
                               <span className="text-[13px] font-bold tracking-tight text-white/90">Wi-Fi</span>
                               <span className="text-[11px] text-white/50 font-bold leading-none mt-0.5 whitespace-nowrap truncate w-full text-left">
-                                {wifiEnabled ? "Sruthika's Network" : "Off"}
+                                {wifiEnabled ? "Bhuvan's Network" : "Off"}
                               </span>
                           </div>
                       </div>

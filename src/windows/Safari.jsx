@@ -9,166 +9,162 @@ import { motion, AnimatePresence } from 'framer-motion';
 import gsap from 'gsap';
 import useDebounce from '@/hooks/use-debounce';
 
-// ─── FAQ Data with rich answer content ─────────────────────────────────────
+// ─── FAQ Data with rich answer content (from bhuvan0x GitHub README) ──────
 const allActionsSample = [
     {
         id: "1",
-        label: "What is your UX design process?",
+        label: "Who is Bhuvan0x?",
         icon: <Search className="h-4 w-4 text-[#4285F4]" />,
-        description: "Discovery, Strategy, & Visuals",
+        description: "The Operator & Current Coordinates",
         short: "Q1",
-        end: "Process",
+        end: "Operator",
         answer: {
-            featured: "My UX design process follows a human-centered, iterative framework built on empathy and data. Beginning with user research and stakeholder alignment, I move into ideation, wireframing, high-fidelity prototyping in Figma, and usability testing — refining at each stage until the solution truly serves its audience.",
+            featured: "Bhuvan (bhuvan0x) is a student developer focused on local-first AI runtimes, interactive web software, and immersive computing. Operating by the motto 'Ideas into living systems', his workflow follows Learn → Experiment → Build, aiming toward next-generation immersive systems and Science & Engineering in Japan (UTokyo).",
             steps: [
-                { title: "01 — Discover", desc: "User interviews, competitive analysis, and stakeholder mapping to build a holistic understanding of the problem space." },
-                { title: "02 — Define", desc: "Synthesize research into clear problem statements, user personas, and journey maps that align the team." },
-                { title: "03 — Design", desc: "Iterate from low-fidelity wireframes to pixel-perfect Figma prototypes, applying design tokens and system thinking." },
-                { title: "04 — Validate", desc: "Conduct moderated usability tests and A/B sessions, then incorporate findings into refined design iterations." },
-                { title: "05 — Deliver", desc: "Collaborate with developers using design specs, component annotations, and QA review for seamless handoff." },
+                { title: "Focus", desc: "AI systems, local-first computing, VR / AR spatial computing, and Human–Computer Interaction (HCI)." },
+                { title: "Mode", desc: "Learn → Experiment → Build — rapid iteration across software, embedded Linux, and interactive web UI." },
+                { title: "Long Game", desc: "Designing next-generation immersive systems that blend local AI intelligence with tactile interfaces." },
+                { title: "North Star", desc: "Science & Engineering in Japan (University of Tokyo CS) via the MEXT scholarship pathway." },
+                { title: "Philosophy", desc: "Less talk. More iteration. Build offline-capable software users actually own and control." },
             ],
             results: [
-                { url: "portfolio.sruthika.in", title: "UX Design Portfolio — Sruthika", desc: "Explore my full UX process through real case studies including user research artifacts, wireframes, and final solutions." },
-                { url: "uxdesign.cc", title: "A Designer's Iterative Process — UX Collective", desc: "Industry-standard approaches to human-centered design and iterative UX methodologies used by top design teams." },
-                { url: "nngroup.com", title: "Design Thinking 101 — Nielsen Norman Group", desc: "The gold standard reference for UX process stages, from empathy mapping to validated prototyping." },
+                { url: "github.com/bhuvan0x", title: "Bhuvan0x — GitHub Profile", desc: "Explore all public repositories, local-first AI experiments, and web software built by Bhuvan." },
+                { url: "linkedin.com/in/bhuvan0x", title: "Bhuvan — LinkedIn", desc: "Connect with Bhuvan and follow his engineering journey toward AI systems and Japan." },
+                { url: "github.com/bhuvan0x?tab=repositories", title: "Repositories — 12+ Open Builds", desc: "Browse pinned projects including Study Arc 2027, Willed Chess, Mouse Pulse, and Termux XFCE tools." },
             ]
         }
     },
     {
         id: "2",
-        label: "What design tools do you use?",
+        label: "What is Alya Primebook (Project Stardust v1.9)?",
         icon: <LayoutGrid className="h-4 w-4 text-[#EA4335]" />,
-        description: "Figma, Adobe XD, & Protopie",
+        description: "Local-First AI Companion on ARM64",
         short: "Q2",
-        end: "Toolkit",
+        end: "Flagship R&D",
         answer: {
-            featured: "My core toolkit centers around Figma for all UI/UX design work — from wireframes to production-ready design systems. I use ProtoPie for advanced micro-interactions and logic-based prototypes, Framer for developer-handoff prototypes with live code, and pair everything with Adobe Creative Suite for brand and illustration work.",
+            featured: "Alya Primebook (Project Stardust v1.9) is Bhuvan's flagship private R&D project — a local-first AI companion engineered for constrained ARM64 hardware using Qwen3 1.7B, Whisper.cpp, Qwen3-TTS.cpp, Rust Core v1.1, SQLite FTS5, and a 3D VRM Scene Studio.",
             steps: [
-                { title: "Figma", desc: "Primary design environment for wireframes, high-fidelity UI, design systems, and collaborative team design." },
-                { title: "ProtoPie", desc: "Complex prototyping tool for sensor-based, logic-driven, and multi-screen interactive experiences." },
-                { title: "Framer", desc: "Code-powered design and prototyping that bridges design-to-development handoff seamlessly." },
-                { title: "Adobe Suite", desc: "Photoshop, Illustrator, and After Effects for branding, iconography, and motion design assets." },
-                { title: "Notion & Miro", desc: "Collaborative workspace tools for user research synthesis, journey mapping, and design documentation." },
+                { title: "01 — Local AI + Voice", desc: "Qwen3 1.7B via llama.cpp, multilingual Whisper.cpp speech recognition, Qwen3-TTS.cpp synthesis, and deterministic routing before inference." },
+                { title: "02 — Three Interfaces", desc: "Browser workspace with live studio controls, keyboard-driven Alya Prime TUI (Stardust), and optional Termux:GUI native Android shell sharing one backend." },
+                { title: "03 — Memory + Knowledge", desc: "SQLite chat sessions & rolling summaries, approved long-term memory, local FTS5 full-text document library, study coach, and daily briefing." },
+                { title: "04 — Avatar + Scene Studio", desc: "3D VRM avatar support in browser, lightweight 2D portrait fallback mode, scene lighting, camera & transform controls, and user presets." },
+                { title: "05 — Engineering + Reliability", desc: "Optional Rust Core v1.1 task supervisor verified on Linux ARM64 with 71 Rust tests, loopback-first runtime, prompt-injection guards, and offline regression suite." },
             ],
             results: [
-                { url: "figma.com", title: "Figma — The Collaborative Design Tool", desc: "Where every pixel of my UI work is crafted, from system components to final handoff specs." },
-                { url: "protopie.io", title: "ProtoPie — Prototype Smarter", desc: "Advanced interactions and conditional logic for realistic, test-ready prototypes." },
-                { url: "framer.com", title: "Framer — Design on the Web", desc: "Bridging the gap between design and code with live, publishable prototypes." },
+                { url: "github.com/bhuvan0x/bhuvan0x", title: "Alya Primebook Architecture Overview", desc: "Full system breakdown featured in Bhuvan0x's GitHub profile README." },
+                { url: "github.com/ggml-org/llama.cpp", title: "llama.cpp — Local LLM Inference", desc: "Powers Qwen3 1.7B inference on constrained ARM64 hardware." },
+                { url: "github.com/ggml-org/whisper.cpp", title: "whisper.cpp — Local Speech ASR", desc: "Multilingual on-device speech recognition integrated into Alya Primebook." },
             ]
         }
     },
     {
         id: "3",
-        label: "How do you approach accessibility?",
+        label: "What is your tech stack and toolbox?",
         icon: <BarChart2 className="h-4 w-4 text-[#FBBC05]" />,
-        description: "WCAG 2.1 & Inclusive Design",
+        description: "Languages, Web, Systems & Local AI",
         short: "Q3",
-        end: "Standards",
+        end: "Toolbox",
         answer: {
-            featured: "Accessibility is embedded into my design process from the very first wireframe, not retrofitted at the end. I design to WCAG 2.1 AA standards at minimum, ensuring sufficient color contrast, scalable typography, keyboard navigability, and proper ARIA semantics — because great design works for every human.",
+            featured: "Bhuvan builds from systems to frontend — spanning TypeScript, Python, C/C++, and Rust, paired with React, Three.js, Linux/XFCE, Termux, and edge local-AI audio/LLM pipelines like llama.cpp, Whisper.cpp, and Qwen3-TTS.cpp.",
             steps: [
-                { title: "Color & Contrast", desc: "All color combinations meet a minimum 4.5:1 contrast ratio for normal text and 3:1 for large text per WCAG 2.1 AA." },
-                { title: "Typography", desc: "Design with scalable type, clear hierarchy, and no text smaller than 16px for body copy to support all reading abilities." },
-                { title: "Keyboard & Focus", desc: "Every interactive element is reachable via keyboard with clearly visible focus states to support motor-impaired users." },
-                { title: "Semantic Structure", desc: "Use proper heading hierarchy, landmark regions, and ARIA labels so screen readers can accurately narrate the UI." },
-                { title: "Inclusive Testing", desc: "Validate with real assistive technologies including VoiceOver, NVDA, and automated audit tools like Axe and Lighthouse." },
+                { title: "Languages", desc: "TypeScript, JavaScript, Python, C, C++, Rust, Bash / Shell, and QML." },
+                { title: "Web & Systems", desc: "React, Vite, Tailwind CSS, Three.js, WebGL, PWA, Node.js, IndexedDB, SQLite, Linux / XFCE, Termux, and CMake." },
+                { title: "Local AI & Audio", desc: "llama.cpp, Qwen3 Local LLMs, Whisper.cpp Speech ASR, Qwen3-TTS.cpp Synthesis, FTS5 Retrieval, and FFmpeg." },
+                { title: "Edge ARM64 Pipelines", desc: "Engineered for constrained Android / Termux and Linux ARM64 devices with explicit process ownership and bounded jobs." },
+                { title: "Exploring Next", desc: "AR / VR Spatial Computing, Human–Computer Interaction, Autonomous AI Agents, and Machine Learning with VRM 3D." },
             ],
             results: [
-                { url: "w3.org/WAI", title: "WCAG 2.1 Guidelines — W3C", desc: "The international standard for web accessibility that frames all my inclusive design decisions." },
-                { url: "a11yproject.com", title: "The A11Y Project — Accessibility Resources", desc: "Community-driven resources for implementing accessibility best practices in design systems." },
-                { url: "deque.com/axe", title: "Axe Accessibility Testing — Deque", desc: "Automated accessibility auditing tool used to validate designs and catch compliance issues." },
+                { url: "github.com/bhuvan0x?tab=repositories", title: "All Open-Source Repositories", desc: "See TypeScript, Python, Shell, JavaScript, and QML builds across Bhuvan's GitHub." },
+                { url: "threejs.org", title: "Three.js & WebGL", desc: "Used to build living 3D interactive worlds like Willed Chess." },
+                { url: "rust-lang.org", title: "Rust Systems Programming", desc: "Used in Alya Primebook's Rust Core v1.1 task supervisor." },
             ]
         }
     },
     {
         id: "4",
-        label: "What is your mobile-first strategy?",
+        label: "Which projects have live deployments?",
         icon: <Video className="h-4 w-4 text-[#34A853]" />,
-        description: "Responsive & Adaptive Design",
+        description: "MEXT Planner, Willed Chess & More",
         short: "Q4",
-        end: "Strategy",
+        end: "Live Apps",
         answer: {
-            featured: "I design mobile-first by default — establishing the core experience on the smallest screen before progressively enhancing for larger viewports. This forces design discipline, prioritizing content hierarchy and touch interactions, while ensuring the experience is never degraded but always elevated as screen real estate increases.",
+            featured: "Six of Bhuvan's web apps are deployed live: MEXT Scholar Planner, Willed Chess, SlideForge AI, AI-Nexus Radar, Mouse Pulse, and NeonFlux Autonomous AI Creator.",
             steps: [
-                { title: "Content Priority", desc: "Define the essential content hierarchy for mobile first, removing anything that isn't critical to the user's core goal." },
-                { title: "Touch-First Interactions", desc: "Design tap targets minimum 44×44px, swipe gestures, and bottom navigation patterns optimized for thumb reach zones." },
-                { title: "Fluid Grid Systems", desc: "Use 4px base grids, fluid columns, and CSS Container Queries to create layouts that adapt naturally across breakpoints." },
-                { title: "Performance Budgets", desc: "Establish image compression standards, lazy loading patterns, and skeleton states to maintain fast load times on mobile networks." },
-                { title: "Progressive Enhancement", desc: "Layer in desktop enhancements like hover states, keyboard shortcuts, and expanded navigation only when space allows." },
+                { title: "MEXT Planner", desc: "Responsive scholarship tracker for MEXT and UTokyo CS admission requirements (mext-scholar-planner.ai.studio)." },
+                { title: "Willed Chess", desc: "3D chess where pieces carry morale, loyalty, fear, and living personalities (willed-chess.netlify.app)." },
+                { title: "AI-Nexus Radar", desc: "Reliability-first web extraction workspace with schema drift repair (ai-nexus-radar.vercel.app)." },
+                { title: "Mouse Pulse", desc: "Client-side mouse diagnostics lab for polling rate & CPI/DPI (mousepulse-web-app-6fef.bolt.host)." },
+                { title: "SlideForge AI & NeonFlux", desc: "Presentation blueprint planner (slideforge-ai.netlify.app) and ViCodathon AI creator build (autonomous-ai-neonflux.ai.studio)." },
             ],
             results: [
-                { url: "smashingmagazine.com", title: "Mobile-First Design Strategy — Smashing Magazine", desc: "In-depth exploration of mobile-first principles and how they translate into superior responsive design." },
-                { url: "material.io", title: "Material Design — Adaptive Layouts", desc: "Google's design system guidelines for building adaptive, responsive interfaces across all screen sizes." },
-                { url: "web.dev", title: "Responsive Design Patterns — web.dev", desc: "Modern CSS and layout strategies for building truly adaptive web experiences." },
+                { url: "willed-chess.netlify.app", title: "Willed Chess — Play Live", desc: "Command living 3D chess pieces with morale, loyalty, and fear." },
+                { url: "mext-scholar-planner.ai.studio", title: "MEXT Scholar Planner — Live App", desc: "Track MEXT scholarship milestones and UTokyo CS requirements." },
+                { url: "ai-nexus-radar.vercel.app", title: "AI-Nexus Radar — Live App", desc: "Catch schema drift and route human-reviewed extraction repairs." },
             ]
         }
     },
     {
         id: "5",
-        label: "How do you handle stakeholder feedback?",
+        label: "How does Willed Chess work?",
         icon: <AudioLines className="h-4 w-4 text-[#4285F4]" />,
-        description: "Collaboration & Iteration",
+        description: "3D Chess & Living Piece Agency Engine",
         short: "Q5",
-        end: "Workflow",
+        end: "3D Game AI",
         answer: {
-            featured: "I treat stakeholder feedback as a design input, not a design instruction. My approach involves structured critique sessions, clearly documented design rationale, and a prioritization framework that balances business goals with user needs — turning conflicting feedback into aligned, evidence-backed design decisions.",
+            featured: "Willed Chess is an original 3D chess experience where traditional rules meet a dynamic 'will' system — living pieces possess unique personalities, morale, loyalty, fear, and emergent behavior while facing intelligent AI opponents.",
             steps: [
-                { title: "Structured Critique Sessions", desc: "Facilitate Design Crits with a clear agenda: context-setting, specific feedback prompts, and time-boxed discussion." },
-                { title: "Design Documentation", desc: "Maintain living design rationale documents that explain why decisions were made, reducing the 'but why?' cycle." },
-                { title: "Feedback Triaging", desc: "Use a 2×2 matrix (user impact vs. business value) to prioritize which feedback to implement, defer, or respectfully decline." },
-                { title: "Prototype-Driven Reviews", desc: "Present interactive prototypes rather than static screens so stakeholders react to the experience, not the visuals." },
-                { title: "Iteration Transparency", desc: "Share version-controlled design files with clear changelogs so stakeholders see evolution and understand the reasoning behind shifts." },
+                { title: "Living Piece Personalities", desc: "Every piece reacts dynamically to the tide of battle rather than acting as a passive token." },
+                { title: "Morale, Loyalty & Fear", desc: "Moves carry psychological consequences beyond standard material trades." },
+                { title: "3D WebGL Presentation", desc: "Crafted with Three.js and WebGL for an interactive, atmospheric board experience in the browser." },
+                { title: "Command Engine", desc: "Balances traditional chess strategy with intelligent AI command decisions." },
+                { title: "Instant Web Play", desc: "Deployed live on Netlify with zero installs required." },
             ],
             results: [
-                { url: "figma.com/community", title: "Design Critique Best Practices — Figma Community", desc: "Frameworks and templates for running effective, constructive design critique sessions with stakeholders." },
-                { url: "invisionapp.com", title: "Stakeholder Management for Designers — InVision", desc: "Practical strategies for aligning stakeholders and navigating conflicting feedback in design projects." },
-                { url: "medium.com/design", title: "Design Decision Frameworks — Medium Design", desc: "Evidence-based frameworks for making and communicating design decisions to non-designer audiences." },
+                { url: "willed-chess.netlify.app", title: "Launch Willed Chess", desc: "Play directly in your browser on Netlify." },
+                { url: "github.com/bhuvan0x/Willed-Chess", title: "Willed-Chess Source Repository", desc: "Explore the project overview, topics, and codebase on GitHub." },
             ]
         }
     },
     {
         id: "6",
-        label: "What are your hobbies?",
+        label: "What is Study Arc 2027?",
         icon: <Music className="h-4 w-4 text-[#EA4335]" />,
-        description: "Music, Movies & Series",
+        description: "Offline CBSE 2027 Study Hub & PWA",
         short: "Q6",
-        end: "Personal",
+        end: "Local-First",
         answer: {
-            featured: "Outside of design, I'm a passionate music listener and a dedicated binge-watcher. I find deep inspiration in the storytelling, visual direction, and emotional pacing of great films and series — experiences that directly inform how I think about user journeys, narrative flow, and the emotional arc of a design.",
+            featured: "Study Arc 2027 is a sleek, 100% offline CBSE 2027 study hub, Pomodoro focus timer, and daily discipline workspace. It runs completely locally in IndexedDB with zero logins required.",
             steps: [
-                { title: "Music Enthusiast", desc: "I listen to an enormous variety of music spanning multiple genres — from soulful Carnatic classical to global pop, indie, and film scores." },
-                { title: "Binge-Watching", desc: "A dedicated watcher of movies and series across genres. I'm drawn to stories with strong visual aesthetics, character depth, and thoughtful pacing." },
-                { title: "Design Inspiration", desc: "Series with exceptional production design — like cinematography, color grading, and UI in sci-fi — constantly inspire my own design sensibility." },
-                { title: "Emotional Storytelling", desc: "The way a film builds emotional connection through visuals directly parallels how I approach designing user experiences that feel meaningful." },
-                { title: "Playlist Curator", desc: "Curating playlists for different moods and activities is a hobby that reflects the same intent-driven thinking I bring to information architecture." },
+                { title: "Live Exam Countdowns", desc: "Tracks CBSE 2027 board countdowns and preparation gaps." },
+                { title: "NCERT Subject Customization", desc: "Supports Class 9–12 NCERT subjects tailored to your own study plan." },
+                { title: "24/7 Lofi Radio & Ambient Audio", desc: "Built-in Lofi Girl live radio and ambient focus soundscapes paired with a Pomodoro timer." },
+                { title: "Flashcard Mind-Maps", desc: "Visual mind-mapping and active recall flashcards integrated directly into the hub." },
+                { title: "True Data Ownership", desc: "All study data stays locally in IndexedDB as a local-first PWA." },
             ],
             results: [
-                { url: "spotify.com", title: "Spotify — Sruthika's Playlists", desc: "A curated collection of playlists spanning mood, genre, and occasion — a window into my listening world." },
-                { url: "letterboxd.com", title: "Letterboxd — Film Diary", desc: "Tracking, reviewing, and discovering films — a habit that sharpens my eye for visual storytelling." },
-                { url: "imdb.com", title: "IMDb — Watchlist & Reviews", desc: "My ever-growing watchlist that spans international cinema, prestige TV, and animated masterpieces." },
+                { url: "github.com/bhuvan0x/Study-Arc-2027-Examinations", title: "Study-Arc-2027-Examinations — GitHub", desc: "Full TypeScript, React, Vite, Tailwind CSS & IndexedDB PWA repository." },
             ]
         }
     },
     {
         id: "7",
-        label: "What are your extra-curricular activities?",
+        label: "What is the Termux Debian & XFCE Lab?",
         icon: <Star className="h-4 w-4 text-[#FBBC05]" />,
-        description: "Stage, Music & Leadership",
+        description: "Android Linux Desktop & QML Tools",
         short: "Q7",
-        end: "Activities",
+        end: "Linux Lab",
         answer: {
-            featured: "Beyond academics and design, I've had a rich life on stage and in leadership. As Musical Club Co-ordinator for Vistara Students Club — my college's cultural association — I led performances and events that brought students together. My roots in Carnatic classical music, which I trained in formally for 7 years, give me a deep appreciation for discipline, structure, and the beauty of craft.",
+            featured: "A collection of lightweight Linux and Android desktop experiments bringing a sleek XFCE X11 desktop straight to ARM64 Android devices via Termux, paired with custom WhiteSur and QML desktop tools.",
             steps: [
-                { title: "Musical Club Co-ordinator", desc: "Served as Co-ordinator of the Music Club under Vistara Students Club, my college's cultural association, organising and leading on-stage musical performances and cultural events." },
-                { title: "Vistara Students Club", desc: "An active member of the college's premier cultural club, contributing to event planning, stage management, and creative direction for college-wide festivals." },
-                { title: "Carnatic Classical Music", desc: "Trained formally in Carnatic classical music for 7 years, developing deep musical knowledge, vocal discipline, and an appreciation for structured, rule-bound artistry." },
-                { title: "On-Stage Performance", desc: "Performed on stage at college culturals and festivals, an experience that built confidence, presence, and the ability to communicate powerfully to an audience." },
-                { title: "Creative Leadership", desc: "Coordinating club activities developed skills in team management, event logistics, and creative collaboration — directly applicable to design project leadership." },
+                { title: "Termux Debian XFCE X11", desc: "Lightweight Linux desktop setup for Android powered by Termux & Termux:X11." },
+                { title: "WhiteSur Wallpaper Control Centre", desc: "Python-based wallpaper control centre built for XFCE Linux with WhiteSur settings." },
+                { title: "Modern Gaming Clock", desc: "A lightweight gaming-style digital desktop clock built in QML for XFCE." },
+                { title: "Sharingan Terminal", desc: "Bonus terminal craft: procedural anime eye evolution rendered live in Python ANSI true-colour." },
             ],
             results: [
-                { url: "vistara.club", title: "Vistara Students Club — Cultural Association", desc: "The college cultural club where I led the music chapter, organising performances and cultural events across the academic year." },
-                { url: "carnaticmusic.in", title: "Carnatic Classical Music — Heritage & Training", desc: "The classical Indian music tradition I trained in for 7 years, building discipline, musicality, and artistic depth." },
-                { url: "portfolio.sruthika.in/about", title: "About Sruthika — Beyond Design", desc: "Learn more about the experiences, interests, and values that shape my approach to design and creativity." },
+                { url: "github.com/bhuvan0x/Termux-Debian-XFCE-X11", title: "Termux-Debian-XFCE-X11 — GitHub", desc: "Android Linux desktop setup guide and shell scripts." },
+                { url: "github.com/bhuvan0x/WALLPAPER-CONTROL-CENTRE", title: "WALLPAPER-CONTROL-CENTRE — GitHub", desc: "Python control centre for XFCE WhiteSur wallpapers." },
+                { url: "github.com/bhuvan0x/Mordern_Gaming_Clock", title: "Mordern_Gaming_Clock — GitHub", desc: "QML gaming-style digital desktop clock for XFCE." },
             ]
         }
     },
@@ -231,7 +227,7 @@ const SearchResultsPage = ({ action, onBack, onNavigate }) => {
                             <SettingsIcon size={20} />
                         </button>
                         <button className="w-8 h-8 rounded-full shadow-sm hover:brightness-110 transition-all shrink-0 overflow-hidden flex items-center justify-center bg-gray-100">
-                            <img src="/images/avatar.png" alt="User" className="w-full h-full object-cover" />
+                            <img src="/images/github/bhuvan-avatar.png" alt="Bhuvan0x" className="w-full h-full object-cover" />
                         </button>
                     </div>
                 </div>
@@ -590,7 +586,7 @@ const SafariWindow = () => {
     const [isRefreshing, setIsRefreshing] = useState(false);
 
     const handleShare = () => {
-        navigator.clipboard.writeText("https://google.com");
+        navigator.clipboard.writeText("https://github.com/bhuvan0x");
         setCopied(true);
         setTimeout(() => setCopied(false), 2000);
     };
@@ -703,7 +699,7 @@ const SafariWindow = () => {
                                         <LayoutGrid size={18} className="text-gray-500" />
                                     </button>
                                     <button className="w-8 h-8 rounded-full shadow-sm hover:brightness-110 transition-all overflow-hidden flex items-center justify-center bg-gray-100">
-                                        <img src="/images/avatar.png" alt="User" className="w-full h-full object-cover" />
+                                        <img src="/images/github/bhuvan-avatar.png" alt="Bhuvan0x" className="w-full h-full object-cover" />
                                     </button>
                                 </div>
 
@@ -831,7 +827,7 @@ const SafariWindow = () => {
                                                             )}
                                                         </ul>
                                                         <div className="px-5 mt-2 flex items-center justify-between text-[11px] text-[#70757a] opacity-80 font-medium">
-                                                            <span className="font-mona tracking-tighter uppercase">Design FAQ</span>
+                                                            <span className="font-mona tracking-tighter uppercase">Developer FAQ</span>
                                                             <div className="flex gap-4">
                                                                 <span>↑↓ navigate</span>
                                                                 <span>↵ select</span>

@@ -99,7 +99,7 @@ const Finder = ({ item }) => {
 
     const favorites = [
       { id: 'about', label: 'About me', icon: User, folder: locations.about },
-      { id: 'resume', label: 'Resume', icon: FileText, folder: locations.resume },
+      { id: 'resume', label: 'Profile', icon: FileText, folder: locations.resume },
       { id: 'trash', label: 'Archive', icon: Trash2, folder: locations.trash },
     ];
 

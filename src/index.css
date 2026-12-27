@@ -199,21 +199,21 @@ body {
   }
 
   #terminal {
-    @apply w-[640px] absolute top-[calc(50%-300px)] left-[calc(50%-320px)] bg-white/95 backdrop-blur-xl shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden font-roboto;
+    @apply w-[680px] max-w-[92vw] max-h-[calc(100vh-150px)] flex flex-col absolute top-14 left-[calc(50%-340px)] bg-white/95 backdrop-blur-xl shadow-2xl drop-shadow-2xl rounded-xl overflow-hidden font-roboto;
 
     h2 {
       @apply font-semibold text-[13px] text-[#4d4d4d] text-center w-full font-inter;
     }
 
     .techstack {
-      @apply text-[15px] font-roboto p-7;
+      @apply text-[14px] font-roboto p-6 overflow-y-auto;
 
       .prompt {
-        @apply mb-6 text-gray-700 flex items-center tracking-wide;
+        @apply mb-4 text-gray-700 flex items-center tracking-wide;
       }
 
       .label {
-        @apply flex items-center ms-11 mt-8 mb-4 text-gray-600 font-medium tracking-tight;
+        @apply flex items-center ms-11 mt-5 mb-3 text-gray-600 font-medium tracking-tight;
 
         p:first-child {
           @apply w-40;
@@ -221,7 +221,7 @@ body {
       }
 
       .content {
-        @apply py-6 border-y border-dashed border-gray-500 space-y-4;
+        @apply py-4 border-y border-dashed border-gray-500 space-y-3;
 
         li {
           @apply flex items-start;
@@ -619,7 +619,7 @@ body {
   }
 
   #resume {
-    @apply w-[768px] max-w-[90vw] h-[80vh] max-h-[900px] absolute inset-0 m-auto z-50 rounded-xl overflow-hidden shadow-2xl drop-shadow-2xl;
+    @apply w-[768px] max-w-[90vw] h-[calc(100vh-148px)] max-h-[820px] absolute top-12 left-0 right-0 mx-auto z-50 rounded-xl overflow-hidden shadow-2xl drop-shadow-2xl;
 
     #window-header {
       h2 {

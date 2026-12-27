@@ -45,7 +45,7 @@ const Terminal = () => {
             animate="visible"
         >
             <motion.p className='prompt' variants={itemVariants}>
-                <span className='font-bold'>@sruthika % </span> show tech stack
+                <span className='font-bold'>@bhuvan0x % </span> show tech stack
                 <motion.span
                     animate={{ opacity: [0, 1] }}
                     transition={{ duration: 0.8, repeat: Infinity, ease: "steps(2)" }}

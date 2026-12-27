@@ -8,33 +8,18 @@ import { useGSAP } from '@gsap/react';
 const Home = () => {
   const { openWindow } = useWindowStore();
   
-  // Get the 3 project folders from locations.work.children
+  // Show the top 3 pinned project folders on the desktop without overlapping the hero title
   const projectFolders = React.useMemo(() => {
-    // Generate positions that avoid the center (roughly 30-70% range in both axes)
-    const areas = [
-      { t: [15, 30], l: [10, 30] }, // Top Left
-      { t: [15, 80], l: [80, 92] }, // Right Side (common for macOS icons)
-      { t: [70, 85], l: [10, 40] }, // Bottom Left
+    const positions = [
+      { top: '18%', left: '10%' },   // Top Left
+      { top: '24%', left: '84%' },   // Right Side
+      { top: '70%', left: '14%' },   // Bottom Left
     ];
-    
-    return locations.work.children.map((folder, i) => {
-      // Find area: JBL is usually the first one but checking name just in case
-      let areaIndex = i % areas.length;
-      if (folder.name.includes('JBL')) {
-        areaIndex = 0; // Top Left
-      } else if (areaIndex === 0) {
-        areaIndex = (i + 1) % areas.length; // Don't give other icons JBL's area if not needed
-      }
 
-      const area = areas[areaIndex];
-      return {
-        ...folder,
-        initialPos: {
-          top: `${Math.floor(Math.random() * (area.t[1] - area.t[0])) + area.t[0]}%`,
-          left: `${Math.floor(Math.random() * (area.l[1] - area.l[0])) + area.l[0]}%`
-        }
-      };
-    });
+    return locations.work.children.slice(0, 3).map((folder, i) => ({
+      ...folder,
+      initialPos: positions[i % positions.length],
+    }));
   }, []);
 
   const floatRefs = React.useRef([]);
@@ -78,7 +63,7 @@ const Home = () => {
           whileHover={{ scale: 1.02 }}
           whileDrag={{ scale: 1.08, zIndex: 40 }}
           style={{ position: 'absolute', top: folder.initialPos.top, left: folder.initialPos.left }}
-          className="pointer-events-auto flex flex-col items-center gap-0.5 group cursor-default w-24 h-24 relative z-0"
+          className="pointer-events-auto flex flex-col items-center gap-0.5 group cursor-default w-36 relative z-0"
           onDoubleClick={() => handleOpen(folder)}
         >
             <div 

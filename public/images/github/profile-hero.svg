@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Bhuvan0x — Ideas into systems</title>
+  <desc id="hero-desc">Animated liquid glass hero banner for Bhuvan (bhuvan0x) featuring morphing obsidian aurora blobs, frosted specular glass panes, rotating crystal 0x emblem, and kinetic workflow stream.</desc>
+
+  <defs>
+    <clipPath id="heroFrame">
+      <rect x="0" y="0" width="1280" height="420" rx="28"/>
+    </clipPath>
+
+    <clipPath id="emblemGlassClip">
+      <rect x="834" y="34" width="408" height="352" rx="24"/>
+    </clipPath>
+
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="48%" stop-color="#0A1022"/>
+      <stop offset="100%" stop-color="#0C0D21"/>
+    </linearGradient>
+
+    <linearGradient id="liquidAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="32%" stop-color="#A78BFA"/>
+      <stop offset="72%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+
+    <linearGradient id="titleGradient" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="42%" stop-color="#C4B5FD"/>
+      <stop offset="75%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#5EEAD4"/>
+    </linearGradient>
+
+    <linearGradient id="glassPaneFill" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.11"/>
+      <stop offset="45%" stop-color="#94A3B8" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.28"/>
+    </linearGradient>
+
+    <linearGradient id="glassRim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="28%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="68%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+
+    <linearGradient id="innerRim" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="35%" stop-color="#C4B5FD" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.10"/>
+    </linearGradient>
+
+    <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="52%" stop-color="#E0F2FE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="horizonRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="22%" stop-color="#A78BFA" stop-opacity="0.48"/>
+      <stop offset="58%" stop-color="#5EEAD4" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+    </linearGradient>
+
+    <radialGradient id="blobViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#0A1022" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blobCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.54"/>
+      <stop offset="52%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A1022" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="blobIce" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="35%" stop-color="#A78BFA" stop-opacity="0.26"/>
+      <stop offset="72%" stop-color="#0EA5E9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#060913" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="crystalCore" cx="32%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="32%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#0F172A" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0.96"/>
+    </radialGradient>
+
+    <!-- Gooey Liquid Fusion Filter -->
+    <filter id="liquidGoo" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="24" result="blur"/>
+      <feColorMatrix in="blur" mode="matrix" values="
+        1 0 0 0 0
+        0 1 0 0 0
+        0 0 1 0 0
+        0 0 0 18 -7" result="goo"/>
+    </filter>
+
+    <filter id="ambientBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="36"/>
+    </filter>
+
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="fineMesh" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#CBD5E1" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .orbitSlow { transform-origin: 1038px 198px; animation: spinCW 26s linear infinite; }
+      .orbitRev { transform-origin: 1038px 198px; animation: spinCCW 19s linear infinite; }
+      .pulseCore { transform-origin: 1038px 198px; animation: breathe 6.5s ease-in-out infinite; }
+      .sheenPass { animation: sweepSheen 7.5s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      .flowDash { stroke-dasharray: 8 10; animation: dashStream 2.4s linear infinite; }
+      .waveDrift { animation: waveFloat 11s ease-in-out infinite; }
+      .waveDriftAlt { animation: waveFloatAlt 14s ease-in-out infinite; }
+
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes breathe {
+        0%, 100% { transform: scale(1); opacity: 0.94; }
+        50% { transform: scale(1.035); opacity: 1; }
+      }
+      @keyframes sweepSheen {
+        0% { transform: translateX(-520px) skewX(-22deg); opacity: 0; }
+        18% { opacity: 1; }
+        55% { transform: translateX(1580px) skewX(-22deg); opacity: 0.8; }
+        100% { transform: translateX(1580px) skewX(-22deg); opacity: 0; }
+      }
+      @keyframes dashStream {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes waveFloat {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(-28px) translateY(8px); }
+      }
+      @keyframes waveFloatAlt {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(24px) translateY(-7px); }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#heroFrame)">
+    <!-- Deep obsidian backdrop -->
+    <rect width="1280" height="420" fill="url(#obsidianBg)"/>
+    <rect width="1280" height="420" fill="url(#fineMesh)"/>
+
+    <!-- Ambient deep aurora wash -->
+    <ellipse cx="260" cy="70" rx="340" ry="180" fill="url(#blobViolet)" opacity="0.42" filter="url(#ambientBlur)">
+      <animate attributeName="cx" values="230;310;230" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;95;60" dur="11s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="1020" cy="210" rx="310" ry="220" fill="url(#blobCyan)" opacity="0.46" filter="url(#ambientBlur)">
+      <animate attributeName="cx" values="1040;960;1040" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;175;220" dur="15s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Morphing Liquid Metaball Cluster -->
+    <g filter="url(#liquidGoo)" opacity="0.56">
+      <circle cx="965" cy="180" r="76" fill="#7C3AED">
+        <animate attributeName="cx" values="955;1055;995;955" dur="11s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="175;140;235;175" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1085" cy="225" r="68" fill="#06B6D4">
+        <animate attributeName="cx" values="1090;990;1070;1090" dur="13s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="225;255;155;225" dur="13s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1025" cy="140" r="52" fill="#6366F1">
+        <animate attributeName="cx" values="1025;1095;965;1025" dur="9.5s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="135;205;215;135" dur="9.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="140" cy="368" r="54" fill="#4F46E5" opacity="0.24">
+        <animate attributeName="cx" values="120;210;120" dur="15s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="376;348;376" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="265" cy="382" r="42" fill="#14B8A6" opacity="0.20">
+        <animate attributeName="cx" values="275;190;275" dur="15s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- Translucent undulating liquid caustic ribbons -->
+    <path class="waveDrift" d="M-40 338 C 190 296, 390 374, 640 330 C 890 286, 1080 364, 1340 318 L 1340 430 L -40 430 Z" fill="#FFFFFF" fill-opacity="0.025"/>
+    <path class="waveDriftAlt" d="M-40 364 C 240 328, 460 398, 720 356 C 950 318, 1120 384, 1340 348 L 1340 430 L -40 430 Z" fill="url(#liquidAccent)" fill-opacity="0.055"/>
+
+    <!-- Left Typography & Narrative Glass Surface -->
+    <rect x="38" y="34" width="768" height="352" rx="24" fill="url(#glassPaneFill)" stroke="url(#innerRim)" stroke-width="1"/>
+    <!-- Top specular glass edge catch -->
+    <path d="M62 35 H782" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Eyebrow Metadata (Clean unboxed typography) -->
+    <text x="74" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.8" fill="#94A3B8">
+      BHUVAN0X <tspan fill="#5EEAD4">·</tspan> STUDENT DEVELOPER <tspan fill="#A78BFA">·</tspan> PERSONAL BUILD LOG
+    </text>
+
+    <!-- Primary Display Headline -->
+    <text x="72" y="164" class="sans" font-size="68" font-weight="800" letter-spacing="-2.4" fill="#F8FAFC">
+      Ideas into
+    </text>
+    <text x="72" y="236" class="sans" font-size="68" font-weight="800" letter-spacing="-2.4" fill="url(#titleGradient)">
+      living systems.
+    </text>
+
+    <!-- Crisp Subhead -->
+    <text x="74" y="282" class="sans" font-size="17" font-weight="400" letter-spacing="0.2" fill="#CBD5E1">
+      Local-first AI runtimes, interactive web software, and immersive computing.
+    </text>
+
+    <!-- Hairline Refractive Rule -->
+    <line x1="74" y1="312" x2="770" y2="312" stroke="url(#horizonRule)" stroke-width="1"/>
+
+    <!-- Animated Kinetic Workflow Strip -->
+    <g transform="translate(74, 350)">
+      <text x="0" y="0" class="mono" font-size="11.5" font-weight="700" letter-spacing="2" fill="#E2E8F0">LEARN</text>
+      <line x1="60" y1="-4" x2="106" y2="-4" stroke="#5EEAD4" stroke-width="1.5" class="flowDash"/>
+      <path d="M100 -8.5 L107 -4 L100 0.5" fill="none" stroke="#5EEAD4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="120" y="0" class="mono" font-size="11.5" font-weight="700" letter-spacing="2" fill="#E2E8F0">EXPERIMENT</text>
+      <line x1="226" y1="-4" x2="272" y2="-4" stroke="#A78BFA" stroke-width="1.5" class="flowDash"/>
+      <path d="M266 -8.5 L273 -4 L266 0.5" fill="none" stroke="#A78BFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <text x="286" y="0" class="mono" font-size="11.5" font-weight="700" letter-spacing="2" fill="#E2E8F0">BUILD</text>
+
+      <text x="696" y="0" text-anchor="end" class="mono" font-size="11" font-weight="500" letter-spacing="1.5" fill="#94A3B8">
+        12 REPOS · PROJECT STARDUST
+      </text>
+    </g>
+
+    <!-- Right Liquid-Crystal Emblem Glass Panel -->
+    <g clip-path="url(#emblemGlassClip)">
+      <rect x="834" y="34" width="408" height="352" rx="24" fill="url(#glassPaneFill)"/>
+      <!-- Inner caustic glow -->
+      <circle cx="1038" cy="198" r="148" fill="url(#blobIce)" opacity="0.65"/>
+
+      <!-- Rotating Orbital Glass Rings -->
+      <g class="orbitSlow" fill="none">
+        <circle cx="1038" cy="198" r="126" stroke="url(#liquidAccent)" stroke-opacity="0.34" stroke-width="1.2" stroke-dasharray="14 10"/>
+        <ellipse cx="1038" cy="198" rx="146" ry="52" stroke="#A78BFA" stroke-opacity="0.46" stroke-width="1.2" transform="rotate(-28 1038 198)"/>
+        <circle cx="1164" cy="198" r="4.5" fill="#5EEAD4" filter="url(#softGlow)"/>
+      </g>
+
+      <g class="orbitRev" fill="none">
+        <circle cx="1038" cy="198" r="102" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 8"/>
+        <ellipse cx="1038" cy="198" rx="144" ry="50" stroke="#5EEAD4" stroke-opacity="0.38" stroke-width="1.2" transform="rotate(36 1038 198)"/>
+        <circle cx="936" cy="198" r="4" fill="#C4B5FD" filter="url(#softGlow)"/>
+      </g>
+
+      <!-- Frosted Crystal Lens Core -->
+      <g class="pulseCore">
+        <circle cx="1038" cy="198" r="78" fill="url(#crystalCore)" stroke="url(#glassRim)" stroke-width="1.4"/>
+        <!-- Specular crescent reflection inside crystal orb -->
+        <path d="M982 168 A66 66 0 0 1 1080 146" fill="none" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+        <text x="1038" y="220" text-anchor="middle" class="mono" font-size="68" font-weight="700" letter-spacing="-5" fill="#F8FAFC">0x</text>
+      </g>
+
+      <!-- Bottom Caption aligned to left pane workflow baseline (y=350) -->
+      <text x="1038" y="350" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="2.6" fill="#CBD5E1">
+        CURIOSITY → ENGINEERING
+      </text>
+    </g>
+
+    <!-- Right Panel Crisp Specular Border -->
+    <rect x="834" y="34" width="408" height="352" rx="24" fill="none" stroke="url(#glassRim)" stroke-width="1.1"/>
+    <path d="M862 35 H1214" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="1.2" stroke-linecap="round"/>
+
+    <!-- Diagonal Sweeping Optical Glass Sheen -->
+    <rect x="0" y="0" width="260" height="420" fill="url(#sheenGrad)" class="sheenPass"/>
+
+    <!-- Outer Fresnel Rim -->
+    <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="27.25" fill="none" stroke="url(#glassRim)" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -12,28 +12,34 @@ const SEARCH_DATA = [
   // Navigation Links
   { id: 'nav-projects',   type: 'nav',     title: 'Projects',    subtitle: 'Open Portfolio Window',  icon: Folder,   action: 'finder',   category: 'Navigation' },
   { id: 'nav-contact',    type: 'nav',     title: 'Contact',     subtitle: 'Get in Touch',            icon: Globe,    action: 'contact',  category: 'Navigation' },
-  { id: 'nav-resume',     type: 'nav',     title: 'Resume',      subtitle: 'View Full Resume (PDF)',  icon: FileText, action: 'resume',   category: 'Navigation' },
+  { id: 'nav-resume',     type: 'nav',     title: 'Profile',     subtitle: 'View GitHub README Profile', icon: FileText, action: 'resume',   category: 'Navigation' },
 
   // Apps
-  { id: 'app-finder',     type: 'app',     title: 'Portfolio',   subtitle: 'Browse Projects',         icon: Folder,   action: 'finder',   category: 'Applications', img: '/images/finder.png' },
-  { id: 'app-safari',     type: 'app',     title: 'Articles',    subtitle: 'Read Blog Posts',         icon: Globe,    action: 'safari',   category: 'Applications', img: '/images/safari.png' },
-  { id: 'app-terminal',   type: 'app',     title: 'Skills',      subtitle: 'Tech Skills & Tools',     icon: FileText, action: 'terminal', category: 'Applications', img: '/images/terminal.png' },
-  { id: 'app-contact',    type: 'app',     title: 'Contact',     subtitle: 'Get in Touch',            icon: Globe,    action: 'contact',  category: 'Applications', img: '/images/contact.png' },
-  { id: 'app-photos',     type: 'app',     title: 'Gallery',     subtitle: 'Design Gallery',          icon: Folder,   action: 'photos',   category: 'Applications', img: '/images/photos.png' },
+  { id: 'app-finder',     type: 'app',     title: 'Portfolio',   subtitle: 'Browse Builds',           icon: Folder,   action: 'finder',   category: 'Applications', img: '/images/finder.png' },
+  { id: 'app-safari',     type: 'app',     title: 'Safari',      subtitle: 'Developer FAQ & Builds',  icon: Globe,    action: 'safari',   category: 'Applications', img: '/images/safari.png' },
+  { id: 'app-terminal',   type: 'app',     title: 'Skills',      subtitle: 'Toolbox & Exploration',   icon: FileText, action: 'terminal', category: 'Applications', img: '/images/terminal.png' },
+  { id: 'app-contact',    type: 'app',     title: 'Contact',     subtitle: 'GitHub & LinkedIn',       icon: Globe,    action: 'contact',  category: 'Applications', img: '/images/contact.png' },
+  { id: 'app-photos',     type: 'app',     title: 'Showcase',    subtitle: 'Visual Build Cards',      icon: Folder,   action: 'photos',   category: 'Applications', img: '/images/photos.png' },
 
   // Projects
-  { id: 'proj-1', type: 'project', title: 'JBL Redesign',        subtitle: 'E-Commerce',    icon: Folder, action: 'finder',   category: 'Projects', img: '/images/project-1.png' },
-  { id: 'proj-2', type: 'project', title: 'Vivid Lux',           subtitle: 'Retail',        icon: Folder, action: 'finder',   category: 'Projects', img: '/images/project-2.png' },
-  { id: 'proj-3', type: 'project', title: 'Pattio - Burger App', subtitle: 'Food Tech',     icon: Folder, action: 'finder',   category: 'Projects', img: '/images/project-3.png' },
+  { id: 'proj-1', type: 'project', title: 'Study Arc 2027',    subtitle: 'Local-First PWA',  icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-study-arc.svg' },
+  { id: 'proj-2', type: 'project', title: 'MEXT Info Guide',   subtitle: 'North Star',       icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-mext-guide.svg' },
+  { id: 'proj-3', type: 'project', title: 'Willed Chess',      subtitle: '3D Game AI',       icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-willed-chess.svg' },
+  { id: 'proj-4', type: 'project', title: 'Alya Primebook',    subtitle: 'Local AI R&D',     icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/alya-primebook.svg' },
+  { id: 'proj-5', type: 'project', title: 'AI-Nexus Radar',    subtitle: 'Data Reliability', icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-ai-nexus.svg' },
+  { id: 'proj-6', type: 'project', title: 'Mouse Pulse',       subtitle: 'Input Telemetry',  icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-mouse-pulse.svg' },
+  { id: 'proj-7', type: 'project', title: 'SlideForge AI',     subtitle: 'Generative AI',    icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-slideforge.svg' },
+  { id: 'proj-8', type: 'project', title: 'Sharingan Terminal',subtitle: 'Procedural Art',   icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-sharingan.svg' },
+  { id: 'proj-9', type: 'project', title: 'Termux XFCE Lab',   subtitle: 'Linux & Android',  icon: Folder, action: 'finder', category: 'Projects', img: '/images/github/card-linux-suite.svg' },
 
   // Skills
-  { id: 'skill-figma',   type: 'skill', title: 'Figma',          subtitle: 'Design Software',  icon: FileText, action: 'terminal', category: 'Skills' },
-  { id: 'skill-sk',      type: 'skill', title: 'Sketch',         subtitle: 'Design Software',  icon: FileText, action: 'terminal', category: 'Skills' },
-  { id: 'skill-xd',      type: 'skill', title: 'Adobe XD',       subtitle: 'Design Software',  icon: FileText, action: 'terminal', category: 'Skills' },
-  { id: 'skill-pp',      type: 'skill', title: 'Protopie',       subtitle: 'Prototyping',       icon: FileText, action: 'terminal', category: 'Skills' },
-  { id: 'skill-framer',  type: 'skill', title: 'Framer',         subtitle: 'Prototyping',       icon: FileText, action: 'terminal', category: 'Skills' },
-  { id: 'skill-miro',    type: 'skill', title: 'Miro',           subtitle: 'User Research',     icon: FileText, action: 'terminal', category: 'Skills' },
-  { id: 'skill-wf',      type: 'skill', title: 'Webflow',        subtitle: 'Web Building',      icon: Globe,    action: 'terminal', category: 'Skills' },
+  { id: 'skill-ts',      type: 'skill', title: 'TypeScript',   subtitle: 'Languages',        icon: FileText, action: 'terminal', category: 'Skills' },
+  { id: 'skill-py',      type: 'skill', title: 'Python',       subtitle: 'Languages',        icon: FileText, action: 'terminal', category: 'Skills' },
+  { id: 'skill-rust',    type: 'skill', title: 'Rust',         subtitle: 'Languages',        icon: FileText, action: 'terminal', category: 'Skills' },
+  { id: 'skill-three',   type: 'skill', title: 'Three.js',     subtitle: 'Web & Frontend',   icon: Globe,    action: 'terminal', category: 'Skills' },
+  { id: 'skill-llama',   type: 'skill', title: 'llama.cpp',    subtitle: 'Local AI & Audio', icon: FileText, action: 'terminal', category: 'Skills' },
+  { id: 'skill-whisper', type: 'skill', title: 'Whisper.cpp',  subtitle: 'Local AI & Audio', icon: FileText, action: 'terminal', category: 'Skills' },
+  { id: 'skill-linux',   type: 'skill', title: 'Linux / XFCE', subtitle: 'Systems & Data',   icon: FileText, action: 'terminal', category: 'Skills' },
 ];
 
 // ─── Result Icon ───────────────────────────────────────────────────────────────
@@ -395,7 +401,7 @@ const SpotlightSearch = ({ isOpen, onClose }) => {
                   className="spotlight-idle"
                 >
                   <SearchIcon size={32} className="spotlight-idle-icon" />
-                  <p className="spotlight-idle-text">Search Sruthika's Portfolio</p>
+                  <p className="spotlight-idle-text">Search Bhuvan's Portfolio</p>
                   <div className="spotlight-hints">
                     <span className="spotlight-hint"><Command size={11} /> Space</span>
                     <span className="spotlight-hint-sep">to toggle</span>

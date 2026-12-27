@@ -47,7 +47,6 @@ const LoginPanel = ({ onSubmit, inputRef, password, setPassword, time }) => {
       {/* Background Image with separate layer to animate scale without clipping items */}
       <div
         className="login-bg absolute inset-0 bg-[url('/images/wallpaper.jpg')] bg-cover bg-center"
-        fetchpriority="high"
       />
       {/* Overlay */}
       <div className="absolute inset-0 bg-black/20 backdrop-blur-[2px] pointer-events-none" />
@@ -80,12 +79,12 @@ const LoginPanel = ({ onSubmit, inputRef, password, setPassword, time }) => {
       {/* User Login */}
       <div className="login-card-anim relative mt-16 sm:absolute sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 flex flex-col items-center z-10">
         <img
-          src="/images/profile-pic.jpg"
-          alt="Sruthika"
+          src="/images/github/bhuvan-avatar.png"
+          alt="Bhuvan0x"
           className="w-24 h-24 rounded-full object-cover object-top border-2 border-white/20 shadow-2xl mb-5"
-          fetchpriority="high"
+          fetchPriority="high"
         />
-        <h3 className="text-xl font-medium tracking-wide mb-6">Sruthika</h3>
+        <h3 className="text-xl font-medium tracking-wide mb-6">Bhuvan0x</h3>
 
         <form onSubmit={onSubmit} className="relative flex items-center">
           <input

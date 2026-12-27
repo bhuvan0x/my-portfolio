@@ -31,7 +31,10 @@ const Archive = () => {
                     <div 
                         key={item.id} 
                         className="flex flex-col items-center gap-1 cursor-pointer group w-24"
-                        onDoubleClick={() => openWindow("imgfile", window.structuredClone ? structuredClone(item) : JSON.parse(JSON.stringify(item)))}
+                        onDoubleClick={() => {
+                            const cloned = window.structuredClone ? structuredClone(item) : JSON.parse(JSON.stringify(item));
+                            openWindow(item.fileType === 'txt' ? "txtfile" : "imgfile", cloned);
+                        }}
                     >
                         <div className="size-[72px] flex items-center justify-center rounded-lg border border-transparent group-hover:bg-black/5 group-hover:border-gray-200/60 transition-all p-1.5 relative">
                             <img src={item.icon || "/images/image.png"} alt={item.name} className="max-h-full max-w-full object-contain filter drop-shadow hover:drop-shadow-md group-hover:scale-105 transition-transform duration-200" />
